@@ -1,0 +1,105 @@
+/* Enterprise SaaS styling for Grocery Intelligence AI */
+
+.block-container {
+    padding-top: 1.5rem;
+    padding-bottom: 2.5rem;
+    max-width: 1400px;
+}
+
+.gi-header {
+    background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+    color: #F8FAFC;
+    padding: 1.25rem 1.5rem;
+    border-radius: 12px;
+    margin-bottom: 1.25rem;
+    border-left: 5px solid #10B981;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+}
+
+.gi-header h1 {
+    margin: 0;
+    font-size: 1.55rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #FFFFFF;
+}
+
+.gi-header p {
+    margin: 0.3rem 0 0 0;
+    font-size: 0.92rem;
+    color: #CBD5E1;
+}
+
+.gi-synth-banner {
+    background-color: #FFFBEB;
+    border: 1px solid #FDE68A;
+    border-left: 4px solid #D97706;
+    color: #92400E;
+    padding: 0.65rem 1rem;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    margin-bottom: 1rem;
+}
+
+.gi-kpi-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    padding: 0.95rem 1.1rem;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    height: 100%;
+}
+
+.gi-kpi-label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #64748B;
+    margin-bottom: 0.35rem;
+}
+
+.gi-kpi-value {
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: #0F172A;
+    line-height: 1.2;
+}
+
+.gi-kpi-sub {
+    font-size: 0.8rem;
+    margin-top: 0.35rem;
+    color: #475569;
+}
+
+.gi-kpi-good { border-top: 3px solid #10B981; }
+.gi-kpi-info { border-top: 3px solid #0284C7; }
+.gi-kpi-warn { border-top: 3px solid #D97706; }
+.gi-kpi-crit { border-top: 3px solid #DC2626; }
+
+.gi-insight-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    padding: 1rem 1.15rem;
+    margin-bottom: 0.75rem;
+}
+
+.gi-badge {
+    display: inline-block;
+    padding: 0.15rem 0.55rem;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+}
+.gi-badge-critical { background: #FEE2E2; color: #991B1B; }
+.gi-badge-high { background: #FEF3C7; color: #92400E; }
+.gi-badge-medium { background: #E0F2FE; color: #075985; }
+.gi-badge-info { background: #D1FAE5; color: #065F46; }
+
+.gi-sidebar-brand {
+    padding: 0.5rem 0.25rem 0.75rem 0.25rem;
+    border-bottom: 1px solid #E2E8F0;
+    margin-bottom: 0.75rem;
+}

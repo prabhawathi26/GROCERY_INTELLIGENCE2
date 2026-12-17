@@ -1,0 +1,37 @@
+sku,name,category,supplier,unit_of_measure,cost_price,selling_price,is_perishable,shelf_life_days,status,data_source
+PROD-1001,Organic Hass Avocados (4-Pack),Fresh Produce,GreenValley Farms Co.,Pack,2.8,4.99,True,6.0,Active,synthetic
+PROD-1002,Fresh Baby Spinach (250g),Fresh Produce,GreenValley Farms Co.,Bag,1.4,2.79,True,5.0,Active,synthetic
+PROD-1003,Cavendish Bananas (1kg),Fresh Produce,GreenValley Farms Co.,Bunch,0.75,1.49,True,5.0,Active,synthetic
+PROD-1004,Roma Tomatoes (500g),Fresh Produce,GreenValley Farms Co.,Punnet,1.1,2.29,True,7.0,Active,synthetic
+PROD-1005,Heirloom Purple Carrots (500g),Fresh Produce,GreenValley Farms Co.,Bag,1.5,2.99,True,10.0,Active,synthetic
+PROD-2001,Whole Pasture Milk (1L),Dairy & Eggs,PureDairy Distributors,Carton,1.15,1.99,True,8.0,Active,synthetic
+PROD-2002,Free-Range Large Eggs (12ct),Dairy & Eggs,PureDairy Distributors,Carton,2.4,4.29,True,21.0,Active,synthetic
+PROD-2003,Greek Strained Yogurt (500g),Dairy & Eggs,PureDairy Distributors,Tub,1.9,3.49,True,14.0,Active,synthetic
+PROD-2004,Aged Sharp Cheddar Block (250g),Dairy & Eggs,PureDairy Distributors,Block,2.6,4.79,True,45.0,Active,synthetic
+PROD-2005,Salted Cultured Butter (200g),Dairy & Eggs,PureDairy Distributors,Pack,2.1,3.89,True,60.0,Active,synthetic
+PROD-3001,Artisan Sourdough Boule,Bakery & Bread,GoldenCrust Bakery Supply,Loaf,1.85,4.49,True,4.0,Active,synthetic
+PROD-3002,Whole Wheat Sandwich Loaf,Bakery & Bread,GoldenCrust Bakery Supply,Loaf,1.2,2.89,True,6.0,Active,synthetic
+PROD-3003,Butter Croissants (4-Pack),Bakery & Bread,GoldenCrust Bakery Supply,Box,2.1,4.99,True,3.0,Active,synthetic
+PROD-3004,Multigrain Bagels (6-Pack),Bakery & Bread,GoldenCrust Bakery Supply,Bag,1.65,3.69,True,6.0,Active,synthetic
+PROD-4001,Antibiotic-Free Chicken Breast (500g),Meat & Seafood,PrimeHarvest Meats & Fish,Tray,3.9,6.99,True,5.0,Active,synthetic
+PROD-4002,Atlantic Salmon Fillets (300g),Meat & Seafood,PrimeHarvest Meats & Fish,Tray,5.8,9.99,True,4.0,Active,synthetic
+PROD-4003,Grass-Fed Ground Beef (500g),Meat & Seafood,PrimeHarvest Meats & Fish,Pack,4.1,7.29,True,5.0,Active,synthetic
+PROD-4004,Wild-Caught Tiger Prawns (400g),Meat & Seafood,PrimeHarvest Meats & Fish,Pack,6.5,11.49,True,4.0,Seasonal,synthetic
+PROD-5001,Extra Virgin Olive Oil (750ml),Pantry Staples,MetroPantry Wholesale,Bottle,6.2,11.99,False,,Active,synthetic
+PROD-5002,Aged Basmati Rice (2kg),Pantry Staples,MetroPantry Wholesale,Bag,3.4,6.49,False,,Active,synthetic
+PROD-5003,Bronze-Die Spaghetti (500g),Pantry Staples,MetroPantry Wholesale,Pack,0.95,2.19,False,,Active,synthetic
+PROD-5004,San Marzano Crushed Tomatoes (400g),Pantry Staples,MetroPantry Wholesale,Can,1.15,2.49,False,,Active,synthetic
+PROD-5005,Raw Wildflower Honey (350g),Pantry Staples,MetroPantry Wholesale,Jar,3.8,7.49,False,,Active,synthetic
+PROD-5006,Truffle Infused Risotto Mix (250g),Pantry Staples,MetroPantry Wholesale,Box,3.9,7.99,False,,Active,synthetic
+PROD-6001,Cold-Pressed Orange Juice (1L),Beverages,Fizz & Frost Logistics,Bottle,2.1,4.29,True,12.0,Active,synthetic
+PROD-6002,Arabica Whole Bean Coffee (500g),Beverages,Fizz & Frost Logistics,Bag,6.4,12.99,False,,Active,synthetic
+PROD-6003,Sparkling Mineral Water (6x500ml),Beverages,Fizz & Frost Logistics,Pack,2.3,4.99,False,,Active,synthetic
+PROD-6004,Organic Matcha Green Tea (100g),Beverages,Fizz & Frost Logistics,Tin,5.5,10.99,False,,Active,synthetic
+PROD-6005,Electrolyte Sports Hydration (750ml),Beverages,Fizz & Frost Logistics,Bottle,1.05,2.49,False,,Active,synthetic
+PROD-7001,Organic Mixed Berries (600g),Frozen Foods,Fizz & Frost Logistics,Bag,2.9,5.79,False,,Active,synthetic
+PROD-7002,Wood-Fired Margherita Pizza (400g),Frozen Foods,Fizz & Frost Logistics,Box,2.75,5.99,False,,Active,synthetic
+PROD-7003,Madagascar Vanilla Bean Ice Cream (500ml),Frozen Foods,Fizz & Frost Logistics,Tub,2.6,5.49,False,,Active,synthetic
+PROD-7004,Edamame Soybeans Shelled (400g),Frozen Foods,Fizz & Frost Logistics,Bag,1.45,3.19,False,,Active,synthetic
+PROD-8001,Sea Salt Kettle Potato Chips (150g),Snacks & Confectionery,MetroPantry Wholesale,Bag,1.25,2.99,False,,Active,synthetic
+PROD-8002,72% Dark Chocolate Bar (100g),Snacks & Confectionery,MetroPantry Wholesale,Bar,1.6,3.79,False,,Active,synthetic
+PROD-8003,Roasted Sea Salted Almonds (250g),Snacks & Confectionery,MetroPantry Wholesale,Pouch,3.1,6.49,False,,Active,synthetic
